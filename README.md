@@ -4,10 +4,6 @@
 
 <br />
 
-I build backend and platform systems, mostly the parts that have to stay correct when several things happen at once — matching engines, inference services, event pipelines. Currently in my third year at IIIT Delhi, studying computer science alongside economics, and doing research at the Complex Systems Laboratory.
-
-Off the keyboard: piano, santoor, badminton, and a 3×3 that never quite gets put down.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/akshat-bajpai/akshat-bajpai/main/assets/rule.svg" width="100%" alt="" />
 </div>
